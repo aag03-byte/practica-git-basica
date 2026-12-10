@@ -1,0 +1,28 @@
+ORDENADORS I COMANDES BÀSIQUES DE GIT
+
+- git init: Inicialitza un repositori nou en local.
+  Exemple: git init
+
+- git clone: Descarrega un repositori remot al teu ordinador.
+  Exemple: git clone https://github.com/usuari/repositori.git
+
+- git status: Mostra l'estat dels fitxers (modificats, nous o preparats).
+  Exemple: git status
+
+- git add: Afegeix fitxers a l'àrea de preparació (staging) per al proper commit.
+  Exemple: git add instruccions.txt
+
+- git commit: Guarda els canvis preparats a l'historial del repositori amb un missatge.
+  Exemple: git commit -m "Afegides instruccions de Git"
+
+- git branch: Llista, crea o elimina branques.
+  Exemple: git branch nova-branca
+
+- git checkout: Permet canviar d'una branca a una altra.
+  Exemple: git checkout instruccions-git
+
+- git merge: Fusiona els canvis d'una branca dins la branca actual.
+  Exemple: git merge instruccions-git
+
+- git push: Puja els commits locals al repositori remot (GitHub).
+  Exemple: git push origin main
