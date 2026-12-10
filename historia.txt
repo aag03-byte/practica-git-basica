@@ -1,0 +1,10 @@
+HISTÒRIA I OBJECTIU DE GIT
+
+Origen i creador:
+Git va ser creat l'any 2005 per Linus Torvalds (el creador del nucli Linux).
+
+Per què es va crear:
+Va néixer de la necessitat de substituir el sistema propietari BitKeeper, que l'equip de desenvolupament del nucli Linux feia servir fins aleshores i que va deixar de ser gratuït. Torvalds necessitava un sistema de control de versions distribuït, molt ràpid, segur i capaç de gestionar projectes grans amb milers de col·laboradors.
+
+Per a què serveix avui dia:
+Actualment és l'estàndard mundial per al control de versions en el desenvolupament de programari. Permet guardar l'historial complet de canvis d'un projecte, treballar en paral·lel mitjançant branques sense trencar el codi principal, recuperar versions anteriors i col·laborar en equip a través de plataformes com GitHub.
